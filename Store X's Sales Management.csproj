@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{39A8E2E4-B841-47E5-9F25-6E01273683C7}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Store_X_s_Sales_Management</RootNamespace>
+    <AssemblyName>Store X%27s Sales Management</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Product Management.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Product Management.Designer.cs">
+      <DependentUpon>Product Management.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Loginn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Loginn.Designer.cs">
+      <DependentUpon>Loginn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main screen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main screen.Designer.cs">
+      <DependentUpon>Main screen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Invoice Management.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Invoice Management.Designer.cs">
+      <DependentUpon>Invoice Management.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Staff Management.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Staff Management.Designer.cs">
+      <DependentUpon>Staff Management.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer Management.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer Management.Designer.cs">
+      <DependentUpon>Customer Management.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Statistical.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Statistical.Designer.cs">
+      <DependentUpon>Statistical.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Product Management.resx">
+      <DependentUpon>Product Management.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Loginn.resx">
+      <DependentUpon>Loginn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main screen.resx">
+      <DependentUpon>Main screen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Invoice Management.resx">
+      <DependentUpon>Invoice Management.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Staff Management.resx">
+      <DependentUpon>Staff Management.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer Management.resx">
+      <DependentUpon>Customer Management.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Statistical.resx">
+      <DependentUpon>Statistical.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\quan-lý-chat-luong-san-pham-1.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
